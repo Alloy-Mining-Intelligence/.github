@@ -46,5 +46,7 @@ versions unless explicitly stated.
 ## Scope
 
 This policy covers the repositories in the [Alloy Mining Intelligence](https://github.com/Alloy-Mining-Intelligence)
-organization. It does not cover vulnerabilities in third-party services or dependencies — please report
-those to the relevant maintainer, though we are glad to hear about anything reachable through our code.
+organization. Archived repositories are read-only and no longer maintained; the remediation targets above
+do not apply to them. It does not cover vulnerabilities in third-party services or dependencies — please
+report those to the relevant maintainer, though we are glad to hear about anything reachable through our
+code.
